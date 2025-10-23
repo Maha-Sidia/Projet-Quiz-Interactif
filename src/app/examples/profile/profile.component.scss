@@ -1,0 +1,46 @@
+.btn-custom {
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    color: white;
+    font-size: 16px;
+    margin: 10px;
+    transition: background-color 0.3s, transform 0.3s;
+    cursor: pointer;
+    width: 200px;
+
+    &:hover {
+        transform: scale(1.05);
+    }
+}
+
+.btn-red {
+    background-color: #e12d2d; // Corresponding to the red color in the image
+
+    &:hover {
+        background-color: #c32020; // Darker shade of red on hover
+    }
+}
+
+.btn-green {
+    background-color: #00c48c; // Corresponding to the green color in the image
+
+    &:hover {
+        background-color: #00a876; // Darker shade of green on hover
+    }
+}
+
+.btn-blue {
+    background-color: #1f8ef1; // Corresponding to the blue color in the image
+
+    &:hover {
+        background-color: #186bbd; // Darker shade of blue on hover
+    }
+}
+.row {
+    display: flex;
+    justify-content: center; /* Centre les boutons horizontalement */
+    align-items: center; /* Centre les boutons verticalement */
+    gap: 20px; /* Ajoute de l'espace entre les boutons */
+    margin-left: 230px;
+}

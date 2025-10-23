@@ -1,0 +1,23 @@
+<!-- resultat.component.html -->
+<div class="container">
+    <h2 class="text-center">RESULTATS</h2>
+    <table class="table table-bordered">
+      <thead>
+        <tr>
+          <th>E-mail</th>
+          <th>ID Quiz</th>
+          <th>Score Total</th>
+          <th>Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let result of results">
+          <td>{{ result.email }}</td>
+          <td>{{ result.id_quiz }}</td>
+          <td>{{ result.total_score }}</td>
+          <td>{{ result.date }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  

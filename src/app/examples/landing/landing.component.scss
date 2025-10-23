@@ -1,0 +1,206 @@
+.page-header {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+  
+    .filter {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.2); // Dark overlay to enhance readability
+    }
+  
+    .container {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+  
+      .motto {
+        font-family: 'Poppins', sans-serif;
+        margin-top: 50px;
+  
+        h1 {
+          font-size: 4rem;
+          font-weight: 700;
+          text-transform: uppercase;
+          color: #e0b3ff; // Soft purple
+          margin-bottom: 10px;
+        }
+  
+        h3 {
+          font-size: 1.5rem;
+          color: #d3a8ff;
+          margin-bottom: 5px;
+        }
+  
+        h4 {
+          font-size: 1.2rem;
+          color: #c78bff;
+        }
+  
+        a,
+        .btn {
+          font-size: 1rem;
+          color: #fff;
+          background: transparent;
+          border: 2px solid #d8b6ff; // Light purple for the button border
+          padding: 10px 30px;
+          border-radius: 30px;
+          margin: 10px;
+          transition: background 0.3s ease, color 0.3s ease;
+  
+          &:hover {
+            background: #b57fff;
+            color: #fff;
+            border-color: #b57fff; // Darker purple on hover
+          }
+  
+          .fa-play {
+            margin-right: 10px;
+          }
+        }
+  
+        button {
+          cursor: pointer;
+        }
+      }
+    }
+  }
+  
+  .main {
+    .section {
+      padding: 60px 0;
+  
+      h2.title {
+        font-size: 2.5rem;
+        font-weight: bold;
+        color: #6a0dad; // Deep purple for the section title
+      }
+  
+      h5.description {
+        font-size: 1.2rem;
+        color: #7a1b8d; // Muted purple
+        margin-bottom: 40px;
+      }
+  
+      .custom-purple-btn {
+        background-color: #9c27b0;
+        color: #fff;
+  
+        &:hover {
+          background-color: #7a1b8d;
+        }
+      }
+  
+      .info {
+        text-align: center;
+  
+        .icon-purple {
+          color: #d1a9ff;
+          font-size: 3rem;
+          margin-bottom: 10px;
+        }
+  
+        h4.info-title {
+          font-size: 1.4rem;
+          color: #8e44ad;
+          margin-bottom: 10px;
+        }
+  
+        p.description {
+          color: #7f8c8d;
+          font-size: 1rem;
+          margin-bottom: 20px;
+        }
+  
+        a.btn-purple {
+          color: #9b59b6;
+          text-decoration: underline;
+          font-weight: bold;
+  
+          &:hover {
+            color: #8e44ad;
+          }
+        }
+      }
+    }
+  
+    .landing-section {
+      background: #f7f5fa; // Soft background for contrast
+  
+      h2.text-center {
+        font-size: 2rem;
+        color: #8e44ad;
+      }
+  
+      .contact-form {
+        padding: 30px;
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  
+        label {
+          font-size: 1.2rem;
+          font-weight: 600;
+          color: #8e44ad;
+        }
+  
+        .input-group {
+          margin-bottom: 20px;
+          border: 2px solid #d8b6ff;
+          border-radius: 30px;
+  
+          .input-group-prepend {
+            background-color: #d8b6ff;
+            border-radius: 30px 0 0 30px;
+            color: white;
+          }
+  
+          .input-group-text {
+            border: none;
+            background-color: transparent;
+            color: white;
+          }
+  
+          input {
+            border: none;
+            box-shadow: none;
+            color: #333;
+            font-size: 1rem;
+  
+            &:focus {
+              border: none;
+              outline: none;
+              box-shadow: none;
+            }
+          }
+        }
+  
+        textarea {
+          border: 2px solid #d8b6ff;
+          border-radius: 10px;
+          padding: 10px;
+          resize: none;
+          margin-bottom: 20px;
+          color: #333;
+        }
+  
+        .custom-purple-btn {
+          background-color: #9c27b0;
+          color: white;
+  
+          &:hover {
+            background-color: #7a1b8d;
+          }
+        }
+      }
+    }
+  }
+  

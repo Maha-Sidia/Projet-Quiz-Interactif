@@ -1,0 +1,69 @@
+.page-header {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+  
+    .filter {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5); // Dark overlay for better contrast
+    }
+  
+    .container {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+  
+      .motto {
+        font-family: 'Poppins', sans-serif;
+        margin-top: 50px;
+  
+        h1 {
+          font-size: 4rem;
+          font-weight: 700;
+          text-transform: uppercase;
+          color: #e0b3ff; // Light purple for title
+          margin-bottom: 20px;
+        }
+  
+        h2 {
+          font-size: 2rem;
+          font-weight: 500;
+          color: #d1a9ff; // Softer purple for subtitle
+          margin-bottom: 30px;
+        }
+  
+        button {
+          font-size: 1.2rem;
+          color: #fff;
+          background: transparent;
+          border: 2px solid #d8b6ff; // Light purple button border
+          padding: 10px 30px;
+          border-radius: 30px;
+          margin: 10px;
+          transition: background 0.3s ease, color 0.3s ease;
+          cursor: pointer;
+  
+          &:hover {
+            background: #b57fff; // Darker purple on hover
+            color: #fff;
+            border-color: #b57fff; // Matching border on hover
+          }
+  
+          &:focus {
+            outline: none;
+            box-shadow: 0 0 10px #b57fff; // Light purple focus effect
+          }
+        }
+      }
+    }
+  }
+  

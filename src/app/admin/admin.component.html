@@ -1,0 +1,31 @@
+<div class="container">
+  <h2 class="text-center">Demandes</h2>
+  <div class="demandes-table">
+    <table class="table table-striped">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Picture</th>
+          <th>Date</th>
+          <th>Theme</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let demande of demandes">
+          <td>{{ demande.id }}</td>
+          <td>{{ demande.name }}</td>
+          <td>{{ demande.email }}</td>
+          <td><img [src]="demande.picture" alt="Picture" class="img-thumbnail" width="50"></td>
+          <td>{{ demande.date_demande}}</td>
+          <td>{{ demande.theme }}</td>
+          <td>
+            <button class="btn btn-success" (click)="confirmDemande(demande.id)">Confirmer</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

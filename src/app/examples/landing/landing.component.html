@@ -1,0 +1,122 @@
+<div class="page-header" data-parallax="true" style="background-image: url('./assets/img/faces/back.avif');">
+    <div class="filter"></div>
+    <div class="container">
+        <div class="motto text-center">
+            <h1> <b>MindQuest</b> </h1>
+            <h3>"Your Gateway to Global Trivia!"</h3>
+            <h4>Culture, Sports, Geography – Master Them All.</h4>
+
+            <br />
+            <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" class="btn btn-outline-neutral btn-round"><i class="fa fa-play"></i>Watch video</a>
+            <button type="button" class="btn btn-outline-neutral btn-round" (click)="goToChoice()">Start your Quiz</button>
+        </div>
+    </div>
+</div>
+<div class="main">
+    <div class="section text-center">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-8 mr-auto ml-auto">
+                <h2 class="title">Let's talk Quizzes</h2>
+                <h5 class="description">Our website is an engaging quiz platform that offers a wide variety of quizzes in three exciting categories: culture, sports, and geography. Whether you're a trivia enthusiast or just looking to test your knowledge, our quizzes provide a fun and educational experience for everyone. With carefully crafted questions across different difficulty levels, users can challenge themselves in their area of interest, track their progress, and even compete with others. Our goal is to make learning enjoyable while offering a platform where users can explore and expand their knowledge in a dynamic and interactive way.</h5>
+                <br>
+                <a href="#paper-kit" class="btn btn-round custom-purple-btn">See Details</a>
+            </div>
+        </div>
+        <br/><br/>
+        <div class="row">
+            <div class="col-md-3">
+                <div class="info">
+                    <div class="icon icon-purple">
+                        <i class="nc-icon nc-album-2"></i>
+                    </div>
+                    <div class="description">
+                        <h4 class="info-title">Beautiful Gallery</h4>
+                        <p class="description">Spend your time generating new ideas. You don't have to think of implementing.</p>
+                        <a href="#pkp" class="btn btn-link btn-purple">See more</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="info">
+                    <div class="icon icon-purple">
+                        <i class="nc-icon nc-bulb-63"></i>
+                    </div>
+                    <div class="description">
+                        <h4 class="info-title">New Ideas</h4>
+                        <p>Larger, yet dramatically thinner. More powerful, but remarkably power efficient.</p>
+                        <a href="#pkp" class="btn btn-link btn-purple">See more</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="info">
+                    <div class="icon icon-purple">
+                        <i class="nc-icon nc-chart-bar-32"></i>
+                    </div>
+                    <div class="description">
+                        <h4 class="info-title">Statistics</h4>
+                        <p>Choose from a veriety of many colors resembling sugar paper pastels.</p>
+                        <a href="#pkp" class="btn btn-link btn-purple">See more</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="info">
+                    <div class="icon icon-purple">
+                        <i class="nc-icon nc-sun-fog-29"></i>
+                    </div>
+                    <div class="description">
+                        <h4 class="info-title">Delightful design</h4>
+                        <p>Find unique and handmade delightful designs related items directly from our sellers.</p>
+                        <a href="#pkp" class="btn btn-link btn-purple">See more</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+
+    </div>
+</div>
+
+
+
+    <div class="section landing-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8 mr-auto ml-auto">
+                    <h2 class="text-center">Keep in touch?</h2>
+                    <form class="contact-form">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <label>Name</label>
+                                <div class="input-group" [ngClass]="{'input-group-focus':focus===true}">
+                                    <div class="input-group-prepend">
+                                      <span class="input-group-text"><i class="nc-icon nc-single-02"></i></span>
+                                    </div>
+                                    <input type="text" class="form-control" placeholder="Name" (focus)="focus=true" (blur)="focus=false" >
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <label>Email</label>
+                                <div class="input-group" [ngClass]="{'input-group-focus':focus1===true}">
+                                    <div class="input-group-prepend">
+                                      <span class="input-group-text">  <i class="nc-icon nc-email-85"></i></span>
+                                    </div>
+                                    <input type="text" class="form-control" placeholder="Email" (focus)="focus1=true" (blur)="focus1=false" >
+                                </div>
+                            </div>
+                        </div>
+                        <label>Message</label>
+                        <textarea class="form-control" rows="4" placeholder="Tell us your thoughts and feelings..."></textarea>
+                        <div class="row">
+                            <div class="col-md-4 mr-auto ml-auto">
+                                <button class="btn btn-round custom-purple-btn">Send Message</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

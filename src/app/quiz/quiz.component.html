@@ -1,0 +1,26 @@
+<div class="quiz-container">
+  <!-- <div class="timer">
+    <p>Temps restant : {{ timeLeft | date:'mm:ss' }}</p>
+  </div> -->
+  <form >
+     <div>
+        <h1>QUIZ</h1>
+        <h6>essayer de completer ton quiz le plus maximum vite</h6>
+      <div *ngFor="let question of quizQuestions">
+        <p>{{ question.question }}</p>
+        <div *ngFor="let option of question.reponse.split(',/')" class="option-container">
+            <input type="radio" [name]="question.id_question" [value]="option" (change)="onOptionChange(question.id_question, option)">
+            <label>{{ option }}</label>
+        </div>
+      </div>
+     </div>
+  </form >
+  
+  <div class="submit-container">
+    <button (click)="submitQuiz()" class="submit-button" >Submit</button>
+     <!-- Afficher le score total après soumission -->
+    <div *ngIf="totalScore !== null">
+      <h3>Votre score total est : {{ totalScore }}</h3>
+    </div>
+  </div>
+</div>

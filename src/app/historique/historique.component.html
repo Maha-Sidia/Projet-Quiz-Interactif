@@ -1,0 +1,21 @@
+<div class="container">
+    <h2 class="text-center">Historiques</h2>
+    <br>
+    
+    <table class="table table-bordered">
+        <thead>
+          <tr>
+            <th>theme</th>
+            <th>Total Score</th>
+            <th>Date</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let historique of historiques">
+            <td>culture</td>
+            <td>{{ historique.total_score }}/10</td>
+            <td>{{ historique.last_date | date:'yyyy-MM-dd' }}</td>
+          </tr>
+        </tbody> 
+    </table>
+  </div>
